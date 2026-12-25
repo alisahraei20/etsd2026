@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alisahraei20.github.io/etsd2026/sitemap.xml
